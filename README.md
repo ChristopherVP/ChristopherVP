@@ -27,6 +27,12 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
 
+### ⚙️ Backend
+
+![Spring Web](https://img.shields.io/badge/Spring_Web-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+
+- **Java microservices** with Spring Web.
+
 ### 🗄️ Databases
 
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge)
@@ -40,6 +46,7 @@
 
 ![NetBeans](https://img.shields.io/badge/NetBeans-1B6AC6?style=for-the-badge&logo=apachenetbeanside&logoColor=white)
 ![Visual Studio Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA_2025.3.1.1-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
@@ -54,6 +61,14 @@
 - **Traffic analysis:** Wireshark.
 - **Servers:** Asterisk (VoIP) and Cisco.
 - **Infrastructure:** Data center fundamentals.
+
+### 🤖 IoT & embedded systems
+
+![Arduino](https://img.shields.io/badge/Arduino_IDE-00878F?style=for-the-badge&logo=arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+
+- Projects built with **Arduino IDE**.
+- 🚀 **Coming soon:** a networked **ESP32** project, to be published here in the next few days.
 
 ---
 
